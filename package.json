@@ -1,0 +1,17 @@
+{
+  "name": "warover-nepal",
+  "version": "1.0.0",
+  "description": "WarOver Nepal — B2B wholesale menswear static site",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "clean": "rm -rf assets/css/styles.css"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

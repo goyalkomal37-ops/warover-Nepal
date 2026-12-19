@@ -1,0 +1,6 @@
+node_modules/
+assets/css/styles.css
+.DS_Store
+*.log
+.env
+.env.local

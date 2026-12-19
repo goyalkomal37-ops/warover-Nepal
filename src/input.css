@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+/* ============================================================
+   WarOver Nepal — Design System (Tailwind v4 CSS-first config)
+   ============================================================ */
+
+@theme {
+  /* --- Brand palette --- */
+  --color-ink:        #111827;
+  --color-ink-soft:   #1F2937;
+  --color-paper:      #FAFAF9;
+  --color-paper-alt:  #F4F4F3;
+  --color-line:       #E5E7EB;
+
+  --color-brand:      #DC2626;
+  --color-brand-dark: #991B1B;
+  --color-gold:       #CA8A04;
+  --color-wa:         #25D366;
+  --color-wa-dark:    #128C7E;
+
+  /* --- Typography --- */
+  --font-sans:    "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", "Inter", ui-sans-serif, sans-serif;
+
+  /* --- Sizing / rhythm --- */
+  --spacing-section: 5.5rem;
+  --radius-card:     0.75rem;
+
+  /* --- Shadows --- */
+  --shadow-card:       0 1px 2px rgba(17,24,39,0.06), 0 8px 24px -12px rgba(17,24,39,0.12);
+  --shadow-card-hover: 0 1px 2px rgba(17,24,39,0.08), 0 16px 40px -16px rgba(17,24,39,0.22);
+}
+
+/* ============================================================
+   Base layer
+   ============================================================ */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: white;
+  }
+}
+
+/* ============================================================
+   Component classes
+   ============================================================ */
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12;
+  }
+
+  .btn,
+  .btn-primary,
+  .btn-ghost,
+  .btn-wa {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3
+           text-sm font-semibold tracking-wide transition-all duration-200
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2;
+  }
+  .btn-primary {
+    @apply bg-brand text-white hover:bg-brand-dark
+           focus-visible:ring-brand shadow-md hover:shadow-lg;
+  }
+  .btn-ghost {
+    @apply border border-ink/15 bg-white text-ink hover:border-ink/40
+           focus-visible:ring-ink;
+  }
+  .btn-wa {
+    @apply bg-wa text-white hover:bg-wa-dark focus-visible:ring-wa shadow-md;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand;
+  }
+
+  .card {
+    @apply rounded-[var(--radius-card)] bg-white border border-line
+           shadow-[var(--shadow-card)] transition-shadow duration-200
+           hover:shadow-[var(--shadow-card-hover)];
+  }
+}
+
+/* ============================================================
+   Utilities
+   ============================================================ */
+@utility text-balance {
+  text-wrap: balance;
+}
+@utility grain {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.035 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ============================================================
+   Site-specific components
+   ============================================================ */
+
+@layer components {
+
+  /* Nav active state (set by main.js via IntersectionObserver) */
+  .nav-active {
+    @apply !text-brand font-semibold;
+  }
+
+  /* Mobile nav drawer */
+  #nav-menu {
+    @apply hidden;
+  }
+  @media (max-width: 1023px) {
+    #nav-menu.is-open {
+      @apply absolute left-0 right-0 top-16 block border-b border-line bg-paper shadow-lg;
+    }
+    #nav-menu.is-open ul {
+      @apply flex flex-col gap-1 px-5 py-4;
+    }
+    #nav-menu.is-open li a {
+      @apply block rounded-lg px-3 py-2.5 text-base text-ink hover:bg-paper-alt;
+    }
+  }
+
+  /* Floating WhatsApp button */
+  .wo-floating-wa {
+    @apply fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full
+           bg-wa text-white shadow-[0_8px_30px_rgba(37,211,102,0.45)]
+           transition-transform duration-200 hover:scale-105 hover:bg-wa-dark
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-wa focus-visible:ring-offset-2;
+  }
+  .wo-floating-wa svg { @apply h-7 w-7; }
+  @media (min-width: 640px) {
+    .wo-floating-wa { @apply bottom-7 right-7 h-16 w-16; }
+    .wo-floating-wa svg { @apply h-8 w-8; }
+  }
+
+  /* Category tabs */
+  .cat-tab {
+    @apply inline-flex items-center justify-center rounded-full border border-line
+           bg-white px-5 py-2.5 text-sm font-semibold text-ink/75
+           transition-all duration-150 hover:border-ink/30 hover:text-ink
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-brand;
+  }
+  .cat-tab.is-active {
+    @apply border-brand bg-brand text-white shadow-md;
+  }
+
+  /* Product card */
+  .product-card {
+    @apply flex flex-col overflow-hidden rounded-[var(--radius-card)] bg-white
+           border border-line shadow-[var(--shadow-card)]
+           transition-all duration-200 hover:-translate-y-0.5
+           hover:shadow-[var(--shadow-card-hover)];
+  }
+  .product-media {
+    @apply relative aspect-[4/5] overflow-hidden bg-paper-alt;
+  }
+  .product-media img {
+    @apply h-full w-full object-cover transition-transform duration-300;
+  }
+  .product-card:hover .product-media img {
+    @apply scale-[1.03];
+  }
+  .product-badge {
+    @apply absolute left-3 top-3 z-10 rounded-full bg-brand px-3 py-1
+           text-[11px] font-bold uppercase tracking-wider text-white
+           shadow-md;
+  }
+  .product-body {
+    @apply flex flex-1 flex-col gap-3 p-5;
+  }
+  .product-meta {
+    @apply flex items-center justify-between gap-2 text-xs;
+  }
+  .product-code {
+    @apply font-mono font-semibold text-ink/70;
+  }
+  .product-moq {
+    @apply rounded-full bg-paper-alt px-2.5 py-1 font-medium text-ink/70;
+  }
+  .product-name {
+    @apply font-display text-lg font-bold leading-snug text-ink;
+  }
+  .product-fabric {
+    @apply text-sm text-ink/65;
+  }
+  .product-colors {
+    @apply flex flex-wrap gap-1.5;
+  }
+  .color-pill {
+    @apply rounded-full border border-line bg-paper px-2.5 py-0.5
+           text-[11px] font-medium text-ink/70;
+  }
+  .product-cta {
+    @apply mt-auto w-full !px-4 !py-2.5 !text-sm;
+  }
+
+  /* Forms */
+  .form-label {
+    @apply mb-1.5 block text-sm font-semibold text-ink;
+  }
+  .form-input {
+    @apply w-full rounded-xl border border-line bg-white px-4 py-3
+           text-sm text-ink placeholder:text-ink/40
+           transition-colors duration-150
+           focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25;
+  }
+  .form-status {
+    @apply mt-3 rounded-lg px-4 py-3 text-sm font-medium;
+  }
+  .form-status[data-state="success"] {
+    @apply bg-emerald-50 text-emerald-800 border border-emerald-200;
+  }
+  .form-status[data-state="error"] {
+    @apply bg-red-50 text-red-800 border border-red-200;
+  }
+  .form-status[data-state="info"] {
+    @apply bg-sky-50 text-sky-800 border border-sky-200;
+  }
+
+  /* Submit button loading state */
+  .is-loading {
+    @apply cursor-wait opacity-75;
+  }
+}

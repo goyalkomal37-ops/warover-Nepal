@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="240 GSM Oversized Tee placeholder">
+  <rect width="600" height="750" fill="#FFF7ED"/>
+  <rect x="40" y="40" width="520" height="670" rx="24" fill="none" stroke="#EA580C33" stroke-width="2" stroke-dasharray="8 8"/>
+  <g transform="translate(300 300)">
+    <rect x="-70" y="-95" width="140" height="170" rx="10" fill="#EA580C22"/>
+    <path d="M-70 -95 L-115 -60 L-95 -20 L-70 -40 Z" fill="#EA580C33"/>
+    <path d="M70 -95 L115 -60 L95 -20 L70 -40 Z" fill="#EA580C33"/>
+    <rect x="-70" y="-95" width="140" height="170" rx="10" fill="none" stroke="#EA580C" stroke-width="3"/>
+    <path d="M-20 -95 Q0 -60 20 -95" fill="none" stroke="#EA580C" stroke-width="3"/>
+    <line x1="0" y1="-70" x2="0" y2="75" stroke="#EA580C" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+  <text x="300" y="560" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="30" fill="#EA580C" text-anchor="middle">240 GSM Oversized Tee</text>
+  <text x="300" y="605" font-family="Inter, Arial, sans-serif" font-size="20" fill="#EA580CCC" text-anchor="middle">100% Combed Cotton · 240 GSM</text>
+  <text x="300" y="655" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="22" fill="#EA580C" text-anchor="middle" letter-spacing="2">WO-201</text>
+  <text x="300" y="690" font-family="Inter, Arial, sans-serif" font-size="13" fill="#EA580C99" text-anchor="middle">IMAGE PLACEHOLDER — replace with studio shot</text>
+</svg>

@@ -1,0 +1,181 @@
+{
+  "products": [
+    {
+      "code": "WO-101",
+      "name": "Bio-Wash Linen Shirt",
+      "category": "shirts",
+      "fabric": "100% Bio-Wash Linen",
+      "gsm": 180,
+      "colorways": [
+        "Ivory",
+        "Sky",
+        "Sage",
+        "Charcoal"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-101.svg",
+      "badge": "Bestseller"
+    },
+    {
+      "code": "WO-102",
+      "name": "Oxford Button-Down",
+      "category": "shirts",
+      "fabric": "100% Cotton Oxford",
+      "gsm": 160,
+      "colorways": [
+        "White",
+        "Blue",
+        "Pink",
+        "Grey"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-102.svg"
+    },
+    {
+      "code": "WO-103",
+      "name": "Cuban Collar Resort Shirt",
+      "category": "shirts",
+      "fabric": "Rayon-Viscose Blend",
+      "gsm": 150,
+      "colorways": [
+        "Beige",
+        "Navy",
+        "Terracotta"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-103.svg",
+      "badge": "New"
+    },
+    {
+      "code": "WO-201",
+      "name": "240 GSM Oversized Tee",
+      "category": "tees",
+      "fabric": "100% Combed Cotton",
+      "gsm": 240,
+      "colorways": [
+        "Black",
+        "White",
+        "Olive",
+        "Rust"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-201.svg",
+      "badge": "Fast-Mover"
+    },
+    {
+      "code": "WO-202",
+      "name": "Heavyweight Boxy Tee",
+      "category": "tees",
+      "fabric": "100% Cotton Loopknit",
+      "gsm": 260,
+      "colorways": [
+        "Cream",
+        "Stone",
+        "Forest"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-202.svg"
+    },
+    {
+      "code": "WO-203",
+      "name": "Graphic Streetwear Tee",
+      "category": "tees",
+      "fabric": "100% Cotton",
+      "gsm": 220,
+      "colorways": [
+        "Black",
+        "Navy",
+        "Maroon"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-203.svg"
+    },
+    {
+      "code": "WO-301",
+      "name": "Slim-Fit Stretch Denim",
+      "category": "denim",
+      "fabric": "98% Cotton / 2% Elastane",
+      "gsm": 340,
+      "colorways": [
+        "Indigo",
+        "Mid-Blue",
+        "Black"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-301.svg",
+      "badge": "Bestseller"
+    },
+    {
+      "code": "WO-302",
+      "name": "Relaxed Cargo Trouser",
+      "category": "denim",
+      "fabric": "Cotton Twill",
+      "gsm": 300,
+      "colorways": [
+        "Olive",
+        "Khaki",
+        "Black"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-302.svg"
+    },
+    {
+      "code": "WO-303",
+      "name": "Straight-Leg Raw Denim",
+      "category": "denim",
+      "fabric": "100% Cotton Selvedge-Effect",
+      "gsm": 380,
+      "colorways": [
+        "Deep Indigo",
+        "Washed Blue"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-303.svg",
+      "badge": "New"
+    },
+    {
+      "code": "WO-401",
+      "name": "Slim Wedding Blazer",
+      "category": "wedding",
+      "fabric": "Poly-Viscose Suiting",
+      "gsm": 260,
+      "colorways": [
+        "Navy",
+        "Charcoal",
+        "Wine"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-401.svg",
+      "badge": "Wedding Season"
+    },
+    {
+      "code": "WO-402",
+      "name": "Nehru Jacket Set",
+      "category": "wedding",
+      "fabric": "Silk-Blend Jacquard",
+      "gsm": 220,
+      "colorways": [
+        "Cream",
+        "Maroon",
+        "Gold"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-402.svg"
+    },
+    {
+      "code": "WO-403",
+      "name": "3-Piece Indo-Western Set",
+      "category": "wedding",
+      "fabric": "Poly-Viscose Blend",
+      "gsm": 250,
+      "colorways": [
+        "Black",
+        "Ivory",
+        "Midnight Blue"
+      ],
+      "moq": "1 set / 6 pcs",
+      "image": "assets/img/products/wo-403.svg",
+      "badge": "Premium"
+    }
+  ]
+}
