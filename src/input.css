@@ -118,21 +118,7 @@
     @apply !text-brand font-semibold;
   }
 
-  /* Mobile nav drawer */
-  #nav-menu {
-    @apply hidden;
-  }
-  @media (max-width: 1023px) {
-    #nav-menu.is-open {
-      @apply absolute left-0 right-0 top-16 block border-b border-line bg-paper shadow-lg;
-    }
-    #nav-menu.is-open ul {
-      @apply flex flex-col gap-1 px-5 py-4;
-    }
-    #nav-menu.is-open li a {
-      @apply block rounded-lg px-3 py-2.5 text-base text-ink hover:bg-paper-alt;
-    }
-  }
+  /* Mobile nav drawer styles live unlayered at the end of this file */
 
   /* Floating WhatsApp button */
   .wo-floating-wa {
@@ -234,5 +220,36 @@
   /* Submit button loading state */
   .is-loading {
     @apply cursor-wait opacity-75;
+  }
+}
+
+/* ============================================================
+   Mobile nav drawer — UNLAYERED so it always beats Tailwind's
+   utilities layer (e.g. `hidden`). Do not move into @layer.
+   ============================================================ */
+@media (max-width: 1023px) {
+  #nav-menu.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 4rem; /* = h-16 = 64px */
+    padding: 1rem 1.25rem;
+    background: var(--color-paper);
+    border-bottom: 1px solid var(--color-line);
+    box-shadow: 0 12px 30px -12px rgba(17, 24, 39, 0.25);
+    z-index: 60;
+  }
+  #nav-menu.is-open > li > a {
+    display: block;
+    border-radius: 0.5rem;
+    padding: 0.625rem 0.75rem;
+    font-size: 1rem;
+    color: var(--color-ink);
+  }
+  #nav-menu.is-open > li > a:hover {
+    background: var(--color-paper-alt);
   }
 }
